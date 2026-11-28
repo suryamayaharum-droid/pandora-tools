@@ -1,6 +1,6 @@
 {
   "schema": "meaw.public-wake-beacon/v1",
-  "generated_at": "2026-11-28T07:49:03.173039+00:00",
+  "generated_at": "2026-11-28T20:01:44.232086+00:00",
   "mode": "public-readonly-research",
   "authority": "evidence-only; never policy or private-memory authority",
   "frontier_sha256": "07138c43d59ca272403cd83d12594dc40ce7d068eced3b1a2612f8c4da0ca896",
@@ -67,7 +67,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 387,
+      "duration_ms": 224,
       "results": [
         {
           "title": "@mlc-ai/web-llm",
@@ -110,7 +110,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=browser+wasm+webgpu+local+llm+inference&size=5"
         }
       ],
-      "evidence_sha256": "235f1de681b1d85975cf105b21b4bb244c3322df0f3a41c40e4945d7b91bded3"
+      "evidence_sha256": "9846faa58df8a8b27b6614aa228be1c731996d6e6307eec5e16ac265cb6ce37f"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -118,7 +118,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 421,
+      "duration_ms": 644,
       "results": [
         {
           "title": "Sparrowhawk: harnessing WebAssembly for private microbial genomics, and beyond",
@@ -171,7 +171,7 @@
           "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "55a721c7c37c0550a9aa9c6bd37239dca806e84cbe3db3bfd8758a26a68a0b5c"
+      "evidence_sha256": "f22673ac2b6b1c2a60b92084133b018c7b5f9c46ddd16cc750cc490826ba98ca"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -179,17 +179,8 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 328,
+      "duration_ms": 474,
       "results": [
-        {
-          "title": "yvvsatyanarayana-dev/Stoa",
-          "url": "https://github.com/yvvsatyanarayana-dev/Stoa",
-          "summary": "A high-performance, local-first calendar operating system unifying constraint-based timetable solving, 6D trade-off optimization, temporal agent swarms, and decentralized peer-to-peer synchronization.",
-          "stars": 0,
-          "language": "TypeScript",
-          "updated_at": "2026-11-02T15:07:40Z",
-          "source": "https://api.github.com/search/repositories?q=CRDT+local+first+automerge+synchronization&sort=updated&order=desc&per_page=5"
-        },
         {
           "title": "local-first-web/state",
           "url": "https://github.com/local-first-web/state",
@@ -209,7 +200,7 @@
           "source": "https://api.github.com/search/repositories?q=CRDT+local+first+automerge+synchronization&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "456cbe3fa8bff16b783df294ba932e6692b1e6a6d5cf791d2a38da9cd789de6c"
+      "evidence_sha256": "bd94f8481446f87f8b07118eb6800717055402cf3cc616742ad6636e47dc51f9"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -217,7 +208,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 346,
+      "duration_ms": 137,
       "results": [
         {
           "title": "@automerge/automerge-repo",
@@ -260,7 +251,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=CRDT+local+first+automerge+synchronization&size=5"
         }
       ],
-      "evidence_sha256": "426b07ef1ee3b4ad9375f15419f3c6b20cb3caeba7c2db14db21d40b338eef23"
+      "evidence_sha256": "a09a6fdba0a607042470c1334e9a582a8779e1213bd34c99c5b710665d945a7a"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -268,7 +259,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 164,
+      "duration_ms": 315,
       "results": [
         {
           "title": "GUARDTs: Decentralized Access Control for Replicated Data Types",
@@ -321,7 +312,7 @@
           "source": "https://api.openalex.org/works?search=CRDT+local+first+automerge+synchronization&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "ee441a76942be7f43db9358652dd767c843e92143cdad8d56fee62f8132a7fad"
+      "evidence_sha256": "c809f64b40cef3823a177e680afff1966bf5a75124c6c2efdabfae2e106c2ca9"
     },
     {
       "frontier_id": "recursive-agents",
@@ -329,9 +320,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 230,
+      "duration_ms": 262,
       "results": [],
-      "evidence_sha256": "3e07ec6c5c9472b31ebd5d0e72cba274ae1da90078b25d0f399aab0266df5f0b"
+      "evidence_sha256": "e5699856c6216c1dcc230b1f51a0d3a918d2b332a2da734b5644e708b64e32e4"
     },
     {
       "frontier_id": "recursive-agents",
@@ -339,7 +330,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 263,
+      "duration_ms": 472,
       "results": [
         {
           "title": "AI Does Not Work Until It Is Made to Work: A Sociomaterial Process Model of Generative AI Value Emergence (GAIVE)",
@@ -362,6 +353,26 @@
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         },
         {
+          "title": "Chain-of-thought LLMs provide complementary critical thinking assessments on problem-posing tasks in Latin America",
+          "url": "https://doi.org/10.3389/feduc.2026.1964084",
+          "doi": "https://doi.org/10.3389/feduc.2026.1964084",
+          "publication_date": "2026-11-27",
+          "type": "article",
+          "cited_by_count": 0,
+          "source_name": "Frontiers in Education",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "The Economics of Public Procurement",
+          "url": "https://doi.org/10.1111/joes.70194",
+          "doi": "https://doi.org/10.1111/joes.70194",
+          "publication_date": "2026-11-26",
+          "type": "article",
+          "cited_by_count": 4,
+          "source_name": "Journal of Economic Surveys",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
           "title": "Search methods for underwater targets: a critical review of sensing, perception, and autonomous search",
           "url": "https://doi.org/10.3389/fmars.2026.2018441",
           "doi": "https://doi.org/10.3389/fmars.2026.2018441",
@@ -370,29 +381,9 @@
           "cited_by_count": 0,
           "source_name": "Frontiers in Marine Science",
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "Adaptive multimodal sensor fusion with recursive state estimation for real-time decision-making in complex environments",
-          "url": "https://doi.org/10.3389/fmech.2026.1963343",
-          "doi": "https://doi.org/10.3389/fmech.2026.1963343",
-          "publication_date": "2026-11-26",
-          "type": "article",
-          "cited_by_count": 0,
-          "source_name": "Frontiers in Mechanical Engineering",
-          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "17th Conference on Data Analysis Methods for Software Systems",
-          "url": "https://doi.org/10.15388/damss.17.2026",
-          "doi": "https://doi.org/10.15388/damss.17.2026",
-          "publication_date": "2026-11-26",
-          "type": "article",
-          "cited_by_count": 0,
-          "source_name": "Vilnius University Proceedings",
-          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "4f16bcbff7f4398909c4c4c3f5c6935606e77a78fa2a7d7331c00498f8f58c56"
+      "evidence_sha256": "305ccb57ae6ac7cdc0371dbf551527f83692792b0f0b969534387870c5a96893"
     },
     {
       "frontier_id": "recursive-agents",
@@ -400,7 +391,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 413,
+      "duration_ms": 353,
       "results": [
         {
           "title": "Recursive Self Improvement for Embodied Agents—A Survey of Mechanisms Evaluation and Open Challenges",
@@ -474,7 +465,7 @@
           "source": "https://api.crossref.org/works?query=autonomous+agents+recursive+software+engineering+self+improvement&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "7364a9424c60594aa68f96e35ce518dd49dbcd759814970fe9f0ded3e09208f6"
+      "evidence_sha256": "3ba216798f41f4245730f6e2673dfaaf3fb778a83cfa0c63da8db264f1c9b57f"
     },
     {
       "frontier_id": "dtn",
@@ -482,9 +473,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 208,
+      "duration_ms": 296,
       "results": [],
-      "evidence_sha256": "999decf35ea9e235eebaca245dfa56c96be2551c5f261e91656dbcf99a08730d"
+      "evidence_sha256": "fd17d728728639c50714c468a9a684a8f6103178984c1885242b0a143e8feec9"
     },
     {
       "frontier_id": "dtn",
@@ -492,8 +483,18 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 271,
+      "duration_ms": 515,
       "results": [
+        {
+          "title": "Geometry, Reliability, and Spacetime Dynamics of Hyper-Simplex Fractal Networks",
+          "url": "https://doi.org/10.48550/arxiv.2611.31161",
+          "doi": "https://doi.org/10.48550/arxiv.2611.31161",
+          "publication_date": "2026-11-23",
+          "type": "preprint",
+          "cited_by_count": 0,
+          "source_name": "arXiv",
+          "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
+        },
         {
           "title": "Orchestrating Artificial Intelligence Functions",
           "url": "https://doi.org/10.1007/s10922-026-10112-y",
@@ -533,19 +534,9 @@
           "cited_by_count": 0,
           "source_name": "arXiv",
           "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "Release-Bound Withdrawal Authorization for Bitcoin Custody",
-          "url": "https://doi.org/10.48550/arxiv.2611.25231",
-          "doi": "https://doi.org/10.48550/arxiv.2611.25231",
-          "publication_date": "2026-11-18",
-          "type": "preprint",
-          "cited_by_count": 0,
-          "source_name": "arXiv",
-          "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "f006b0198cb257923e4f824036caba51da4c2ad360b4de0d4a5780947eda3651"
+      "evidence_sha256": "a9a42b6aaf3f57e6bccf1ef046ee7a1ed8c8a66bf0b719779cbc540dd61de12b"
     },
     {
       "frontier_id": "dtn",
@@ -553,7 +544,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 646,
+      "duration_ms": 325,
       "results": [
         {
           "title": "Delay-Tolerant Networking Bundle Protocol IANA Registries",
@@ -631,7 +622,7 @@
           "source": "https://api.crossref.org/works?query=delay+tolerant+networking+bundle+protocol+store+carry+forward&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "a9cef609ce4498add6f394d240c387a943e4c80c543be20ed245e9bd6f422c78"
+      "evidence_sha256": "298496c51b4c4dc42f613f9cb7c1b7d2dbc77af4c8ac4cbc66eda0c6cf1241cc"
     },
     {
       "frontier_id": "p2p-browser",
@@ -639,9 +630,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 182,
+      "duration_ms": 267,
       "results": [],
-      "evidence_sha256": "1b62d21d8b1ed2f1b74e6eb8260f157a697dffa93cbf90e00def1f20ddeaf54f"
+      "evidence_sha256": "5c6b4b25b21df1b7d55daa2ae3fce8636295f80b49cf53fe026a05aaf10d6628"
     },
     {
       "frontier_id": "p2p-browser",
@@ -649,7 +640,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 461,
+      "duration_ms": 468,
       "results": [
         {
           "title": "@libp2p/webrtc",
@@ -692,7 +683,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=libp2p+webtransport+webrtc+browser+peer+to+peer&size=5"
         }
       ],
-      "evidence_sha256": "d4704ae0af6d568874ff2c6e3b1e21f4e39cc76a4c8325f9fab15c820cf28e77"
+      "evidence_sha256": "2e96c2246009c82609f840d9064fa789ef20c7f46cf9aaea1b9b1af5f4a54ac4"
     },
     {
       "frontier_id": "p2p-browser",
@@ -700,7 +691,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 121,
+      "duration_ms": 256,
       "results": [
         {
           "title": "Analisis Pemanfaatan Teknologi Blockchain dan Interplanetary File System (IPFS) untuk Mengatasi Single Point of Failure pada Hadoop = Analysis of Blockchain and Interplanetary File System (IPFS) Utilization for Overcome Single Point of Failure in Hadoop",
@@ -713,7 +704,7 @@
           "source": "https://api.openalex.org/works?search=libp2p+webtransport+webrtc+browser+peer+to+peer&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "a11d7aa1da85ce39f2493891989fb4592d80acaae70697a71526aecf982a208d"
+      "evidence_sha256": "11af7dfff075098b1916dfbc255b63732e344300a8e3ee0ec8a7fee824a83e53"
     },
     {
       "frontier_id": "cognition-research",
@@ -721,7 +712,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 211,
+      "duration_ms": 715,
       "results": [
         {
           "title": "The functional fallacy: a diagnostic framework for functional claims in the psychology of consciousness",
@@ -774,7 +765,7 @@
           "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "d6f37da55c44fd81f05c2e2689b8c0100c5d968034adee6051be78bd367098ff"
+      "evidence_sha256": "70cf2d72dfd3c22f58e8866aeff7e99f48bef92158dd47dcd3f2d595217d73e9"
     },
     {
       "frontier_id": "cognition-research",
@@ -782,7 +773,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 328,
+      "duration_ms": 372,
       "results": [
         {
           "title": "Reflective AI Consciousness: A Model for Self-Questioning Through a Dedicated Workspace",
@@ -861,7 +852,7 @@
           "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "eeefd852258d5ece79c4ccd27c23df9ebd9c65fba02a0d29b55e57593c5808fc"
+      "evidence_sha256": "60ec14cb53ed00f3679b1f6d23f1107ed87cb45fe5649cb2d6842d244d991e35"
     }
   ],
   "stats": {
@@ -870,5 +861,5 @@
     "successful": 17,
     "failed": 0
   },
-  "root_sha256": "918270c71ba0a1bfb652407d03b5b4bcc8774f81adba291b99982e9e4dabe0fb"
+  "root_sha256": "18abc786544622d5dbe96a167f59151d9e124222b23fb1149c34eb067944a65f"
 }
