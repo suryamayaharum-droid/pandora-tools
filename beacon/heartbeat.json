@@ -1,6 +1,6 @@
 {
   "schema": "meaw.public-wake-heartbeat/v1",
-  "generated_at": "2026-12-08T18:26:10.509951+00:00",
-  "beacon_sha256": "13571519422c8d931f6319add884a4cbd538096f43c24a3849373e54dd8948b9",
+  "generated_at": "2026-12-09T11:22:00.288504+00:00",
+  "beacon_sha256": "7e9c68333e8ff0d4349977c67a44e1fceeefed76373b5bc1ef083377cc01a142",
   "status": "ok"
 }
