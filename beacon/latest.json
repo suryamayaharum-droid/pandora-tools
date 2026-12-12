@@ -1,6 +1,6 @@
 {
   "schema": "meaw.public-wake-beacon/v1",
-  "generated_at": "2026-12-11T15:06:02.063847+00:00",
+  "generated_at": "2026-12-12T09:34:29.642560+00:00",
   "mode": "public-readonly-research",
   "authority": "evidence-only; never policy or private-memory authority",
   "frontier_sha256": "07138c43d59ca272403cd83d12594dc40ce7d068eced3b1a2612f8c4da0ca896",
@@ -11,7 +11,7 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 627,
+      "duration_ms": 643,
       "results": [
         {
           "title": "KarpelesLab/oxinfer",
@@ -59,7 +59,7 @@
           "source": "https://api.github.com/search/repositories?q=browser+wasm+webgpu+local+llm+inference&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "1a3fd96191992885afaba8faa9305f7e4669dee740c030a8395e63ca63219877"
+      "evidence_sha256": "acbe4e5e9256343770de99e2fcae98a3d61a660a49d2c98ad87a7afbbf5b82e5"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -67,7 +67,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 428,
+      "duration_ms": 262,
       "results": [
         {
           "title": "@mlc-ai/web-llm",
@@ -110,17 +110,17 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=browser+wasm+webgpu+local+llm+inference&size=5"
         }
       ],
-      "evidence_sha256": "e79cb2671a42deb932b69efec99c79967050da51187f51124c26fc1ec3af5c5b"
+      "evidence_sha256": "f047a760c2f72ecd15039ef4bc1779f81269f6ea6478a98140b4a1a50272abc9"
     },
     {
       "frontier_id": "browser-local-ai",
       "query": "browser wasm webgpu local llm inference",
       "adapter": "openalex",
       "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "duration_ms": 257,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "duration_ms": 118,
       "results": [],
-      "evidence_sha256": "8fccdfee6b025bbfd889530b96aeadbf345ebc679b44f40576dad6b956dbe0d0"
+      "evidence_sha256": "189c59fc57ca484a917037ff71fa95f25fb77894dea32a3101bbeb4e8466f58a"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -128,7 +128,7 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 501,
+      "duration_ms": 449,
       "results": [
         {
           "title": "local-first-web/state",
@@ -140,7 +140,7 @@
           "source": "https://api.github.com/search/repositories?q=CRDT+local+first+automerge+synchronization&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "df0b5cc8fe03ca9af94a65531b33b35eef702ea42847864dd22d30b0c1576010"
+      "evidence_sha256": "bb95b044f8b53f609a96256968d5b94dc01b82a7e09dfc7ab4ad38a422fea041"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -148,7 +148,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 625,
+      "duration_ms": 248,
       "results": [
         {
           "title": "@automerge/automerge-repo",
@@ -191,17 +191,17 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=CRDT+local+first+automerge+synchronization&size=5"
         }
       ],
-      "evidence_sha256": "738393ae1d73902ccde37c7109bc29d00b97062162b1e936e07f112684ed2254"
+      "evidence_sha256": "b914c23c6327a2bd7de810296a08d7c34448874157ebae94c3d66a7902329879"
     },
     {
       "frontier_id": "local-first-crdt",
       "query": "CRDT local first automerge synchronization",
       "adapter": "openalex",
       "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "duration_ms": 130,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "duration_ms": 83,
       "results": [],
-      "evidence_sha256": "20a263b442244b2a934df33bb91cb23cd203ee72104569a73e8a860dc1ef1ffd"
+      "evidence_sha256": "676abcb1e611a8afcf942eeef21b6b86a8e65f2e023f7d919b2f4e9c27b7e42e"
     },
     {
       "frontier_id": "recursive-agents",
@@ -209,19 +209,70 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 372,
+      "duration_ms": 379,
       "results": [],
-      "evidence_sha256": "c35377eed8ad09578fa3f2d81348833ab01ef1ea6d9dbcff6062bde83c5e2720"
+      "evidence_sha256": "75d34ea3b4186bcc38b9daf9ff2e8da663eb5587a04683de86387cdb112331c6"
     },
     {
       "frontier_id": "recursive-agents",
       "query": "autonomous agents recursive software engineering self improvement",
       "adapter": "openalex",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "duration_ms": 137,
-      "results": [],
-      "evidence_sha256": "7f1967d154116b97c81f45b0c8bed279f77b450e938ebcc7d361af9dc8a0c769"
+      "status": "ok",
+      "error": "",
+      "duration_ms": 808,
+      "results": [
+        {
+          "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
+          "url": "https://doi.org/10.7341/20272317",
+          "doi": "https://doi.org/10.7341/20272317",
+          "publication_date": "2027-01-01",
+          "type": "review",
+          "cited_by_count": 0,
+          "source_name": "Journal of Entrepreneurship Management and Innovation",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "AI Security and Trust: Securing Generative and Agentic AI Systems",
+          "url": "https://doi.org/10.5281/zenodo.24455480",
+          "doi": "https://doi.org/10.5281/zenodo.24455480",
+          "publication_date": "2026-12-15",
+          "type": "book",
+          "cited_by_count": 0,
+          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "AI Does Not Work Until It Is Made to Work: A Sociomaterial Process Model of Generative AI Value Emergence (GAIVE)",
+          "url": "https://openalex.org/W7222991181",
+          "doi": null,
+          "publication_date": "2026-12-14",
+          "type": "article",
+          "cited_by_count": 0,
+          "source_name": "AIS Electronic Library (AISeL)",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "Artificial Intelligence and Human-Induced Pluripotent Stem Cells: Reshaping Cardiovascular Disease Modeling and Regenerative Medicine",
+          "url": "https://doi.org/10.3390/bioengineering13121532",
+          "doi": "https://doi.org/10.3390/bioengineering13121532",
+          "publication_date": "2026-12-11",
+          "type": "article",
+          "cited_by_count": 0,
+          "source_name": "Bioengineering",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "People Before Institutions: Reframing Development Through Behavioral Evolution",
+          "url": "https://doi.org/10.58567/rea06010001",
+          "doi": "https://doi.org/10.58567/rea06010001",
+          "publication_date": "2026-12-10",
+          "type": "article",
+          "cited_by_count": 1,
+          "source_name": "Review of Economic Assessment",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        }
+      ],
+      "evidence_sha256": "7be6a2293e899a86504b5c1fa40650c1c222299e8086616eb4b05c12424a2928"
     },
     {
       "frontier_id": "recursive-agents",
@@ -229,7 +280,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 506,
+      "duration_ms": 718,
       "results": [
         {
           "title": "Recursive Self Improvement for Embodied Agents—A Survey of Mechanisms Evaluation and Open Challenges",
@@ -301,7 +352,7 @@
           "source": "https://api.crossref.org/works?query=autonomous+agents+recursive+software+engineering+self+improvement&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "7235122ca75e5b0d70918dc50364f54ae6ed1b3e72f6c7b86df2f7f4fb8158f7"
+      "evidence_sha256": "5447516bae18eb171baae1abf1d57c1fee776b2421b6f0b979299bad5757d132"
     },
     {
       "frontier_id": "dtn",
@@ -309,19 +360,19 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 299,
+      "duration_ms": 356,
       "results": [],
-      "evidence_sha256": "045303fd9674399e3088c891080f7e691d58d8aaf6029e778dbcae96b8717a0c"
+      "evidence_sha256": "ddc5e2a582d098bdc86eea0826a95894a32b1f08c51985f967d2093ac9b7e52f"
     },
     {
       "frontier_id": "dtn",
       "query": "delay tolerant networking bundle protocol store carry forward",
       "adapter": "openalex",
       "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "duration_ms": 197,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "duration_ms": 74,
       "results": [],
-      "evidence_sha256": "94b1fe0a12c3fdac6fe5a5546616122520a382af843470221b1c2d31fd6bd91b"
+      "evidence_sha256": "5d4d71c4e6c2a8e99e4da13c37c0d5f8d7eb5849c55d668a00e92e4c8eedd334"
     },
     {
       "frontier_id": "dtn",
@@ -329,7 +380,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 1265,
+      "duration_ms": 629,
       "results": [
         {
           "title": "Delay-Tolerant Networking Bundle Protocol IANA Registries",
@@ -407,7 +458,7 @@
           "source": "https://api.crossref.org/works?query=delay+tolerant+networking+bundle+protocol+store+carry+forward&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "49f1c891652d2f16b4c24458d5159725f666a5f363ea948ee5f8eeee11c5ffc1"
+      "evidence_sha256": "405f4c31a6c1cfe5401e05e0daf93445a3f2a7dcfec6c7e902a680f6d623558a"
     },
     {
       "frontier_id": "p2p-browser",
@@ -415,9 +466,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 302,
+      "duration_ms": 378,
       "results": [],
-      "evidence_sha256": "9368dbb1d81ee2d574ccde81c1ab35cef43a4b272fdd2dc686f4d560daaccafd"
+      "evidence_sha256": "16544d4dfeccd7b15c01ee1119eff745e831444922feba60032515ed12939a14"
     },
     {
       "frontier_id": "p2p-browser",
@@ -425,7 +476,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 515,
+      "duration_ms": 348,
       "results": [
         {
           "title": "@libp2p/webrtc",
@@ -468,27 +519,27 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=libp2p+webtransport+webrtc+browser+peer+to+peer&size=5"
         }
       ],
-      "evidence_sha256": "12241f30fdf2fc3d05ab6d2bb374523edf84804b5cd9695863f61b3524e1b4d8"
+      "evidence_sha256": "13f45914706cbb036ba31c8551c010d8c39ce5df399a8b2fe5651b225ebaa359"
     },
     {
       "frontier_id": "p2p-browser",
       "query": "libp2p webtransport webrtc browser peer to peer",
       "adapter": "openalex",
       "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "duration_ms": 127,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "duration_ms": 75,
       "results": [],
-      "evidence_sha256": "3a74054708a6b27498925f54f4a456c5e419667408aa03f9a5b3c94d07ed30bd"
+      "evidence_sha256": "0e5dd3f0ec67bf775a189b5f8c876c0741fe94dd5622175e804294caedffc716"
     },
     {
       "frontier_id": "cognition-research",
       "query": "artificial intelligence metacognition global workspace self model consciousness indicators",
       "adapter": "openalex",
       "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable",
-      "duration_ms": 133,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "duration_ms": 83,
       "results": [],
-      "evidence_sha256": "012b471ea83ff0e48537378362f268260dec5dfa9367384076dd5a982a9ab189"
+      "evidence_sha256": "8ddbb0e65d7ee81684aaabbd2e44568d58ae5f36b20bb99bfaa06750f7db365f"
     },
     {
       "frontier_id": "cognition-research",
@@ -496,7 +547,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 746,
+      "duration_ms": 814,
       "results": [
         {
           "title": "Reflective AI Consciousness: A Model for Self-Questioning Through a Dedicated Workspace",
@@ -575,14 +626,14 @@
           "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "b09f9803c58e8f48d64ceff840f2d8d640b0a9589a1d236c36561a8e5a16d52f"
+      "evidence_sha256": "39add1f8e0cc365878394e8e7fec23cff77c67bb236eca5354c75e010fad8f42"
     }
   ],
   "stats": {
     "queries": 6,
     "adapter_runs": 17,
-    "successful": 11,
-    "failed": 6
+    "successful": 12,
+    "failed": 5
   },
-  "root_sha256": "322489fccd90d242d9f6d7a69c71dbebf989f7c8728a2dbbff91e114d3448f0a"
+  "root_sha256": "aa181727b3ed5777bd4f4267f50a552e8dbc927e3ab1a213c70200d455f80bb7"
 }
