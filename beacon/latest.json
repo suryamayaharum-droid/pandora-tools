@@ -1,6 +1,6 @@
 {
   "schema": "meaw.public-wake-beacon/v1",
-  "generated_at": "2026-12-14T14:04:38.598965+00:00",
+  "generated_at": "2026-12-15T13:56:13.951613+00:00",
   "mode": "public-readonly-research",
   "authority": "evidence-only; never policy or private-memory authority",
   "frontier_sha256": "07138c43d59ca272403cd83d12594dc40ce7d068eced3b1a2612f8c4da0ca896",
@@ -11,7 +11,7 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 490,
+      "duration_ms": 551,
       "results": [
         {
           "title": "KarpelesLab/oxinfer",
@@ -59,7 +59,7 @@
           "source": "https://api.github.com/search/repositories?q=browser+wasm+webgpu+local+llm+inference&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "567b6a1c2ce4756f7ffb999340528bb314668aebfd3e39c9623bd74ff71faf9f"
+      "evidence_sha256": "dc3a55e11da2801aec83dd63397f47d5a831ccab53bb8d2b7089ff3516dcec5a"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -67,7 +67,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 225,
+      "duration_ms": 409,
       "results": [
         {
           "title": "@mlc-ai/web-llm",
@@ -110,7 +110,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=browser+wasm+webgpu+local+llm+inference&size=5"
         }
       ],
-      "evidence_sha256": "df57d21979cd6aebef1e8b7faba33b4fd423c954ec6f74b737cf7df40f7812d4"
+      "evidence_sha256": "1c2f23689122934a69daec5260abfa11376e69f136c7d46fa5564dbd87a3f29f"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -118,8 +118,28 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 656,
+      "duration_ms": 224,
       "results": [
+        {
+          "title": "Lilith Cortex & LetheLattice: Toroidal Associative Memory and Multi-Stage Cortical Orchestration for Sub-4B Quantized Code Synthesis",
+          "url": "https://doi.org/10.5281/zenodo.25143137",
+          "doi": "https://doi.org/10.5281/zenodo.25143137",
+          "publication_date": "2026-12-13",
+          "type": "article",
+          "cited_by_count": 0,
+          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "A Serialisation Ceiling in Browser-Native Semantic Retrieval: Mechanism, Prediction, and Remedy",
+          "url": "https://doi.org/10.2991/978-94-6239-899-3_3",
+          "doi": "https://doi.org/10.2991/978-94-6239-899-3_3",
+          "publication_date": "2026-12-11",
+          "type": "book-chapter",
+          "cited_by_count": 0,
+          "source_name": null,
+          "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
+        },
         {
           "title": "EldrAI: A Privacy-Preserving Ambient Telepresence and Edge Computer Vision Framework for Real-Time Fall Detection and Dialect-Resilient Multilingual Voice Medication Adherence",
           "url": "https://doi.org/10.5281/zenodo.24885542",
@@ -149,29 +169,9 @@
           "cited_by_count": 0,
           "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
           "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "CrysViz: A Portable, Browser-Based Tool for Crystal Structure Visualisation and Analysis",
-          "url": "https://doi.org/10.48550/arxiv.2611.41613",
-          "doi": "https://doi.org/10.48550/arxiv.2611.41613",
-          "publication_date": "2026-11-30",
-          "type": "preprint",
-          "cited_by_count": 0,
-          "source_name": "arXiv",
-          "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "Sparrowhawk: harnessing WebAssembly for private microbial genomics, and beyond",
-          "url": "https://doi.org/10.64898/2026.11.18.767565",
-          "doi": "https://doi.org/10.64898/2026.11.18.767565",
-          "publication_date": "2026-11-19",
-          "type": "preprint",
-          "cited_by_count": 0,
-          "source_name": "bioRxiv (Cold Spring Harbor Laboratory)",
-          "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "1a2834b42f25ed356c21b6dae96739399d1a3cc48ea03be3e3fa41b39dd202f3"
+      "evidence_sha256": "677635ae06ae260ae423f8139b4bfb4902326f97483e0d54c3f34f178012e4da"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -179,7 +179,7 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 392,
+      "duration_ms": 342,
       "results": [
         {
           "title": "local-first-web/state",
@@ -191,7 +191,7 @@
           "source": "https://api.github.com/search/repositories?q=CRDT+local+first+automerge+synchronization&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "0a3a2105b24cecd166dcd1293dfe79035f15edc628209c93474d4b7b2a238e35"
+      "evidence_sha256": "42936b1f1a690454a2c9c09c8264209213aabbf0fbb54f6794faba238193de4f"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -199,7 +199,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 185,
+      "duration_ms": 524,
       "results": [
         {
           "title": "@automerge/automerge-repo",
@@ -242,7 +242,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=CRDT+local+first+automerge+synchronization&size=5"
         }
       ],
-      "evidence_sha256": "a3552660d3b376b2063d4d8186424b36a7789b8065c42b0dd7869d02d8ce9174"
+      "evidence_sha256": "67b0a02aeaa3b2d821523fe84fdacdf486f3588115d4a3462f55979a4869f34f"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -250,7 +250,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 386,
+      "duration_ms": 208,
       "results": [
         {
           "title": "Schema-Aware CRDT Synchronization for Offline-First Agricultural Marketplaces",
@@ -303,7 +303,7 @@
           "source": "https://api.openalex.org/works?search=CRDT+local+first+automerge+synchronization&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "8ebe6ffa1ef70b1d476c027d58868ae9d7807dd87a14cc3b6fa0c10d9748e861"
+      "evidence_sha256": "8ce4f3a2f2a84defe1e8937d86c2120cc56cffc05d367327ef8e3429ef232fc6"
     },
     {
       "frontier_id": "recursive-agents",
@@ -311,9 +311,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 262,
+      "duration_ms": 258,
       "results": [],
-      "evidence_sha256": "e5699856c6216c1dcc230b1f51a0d3a918d2b332a2da734b5644e708b64e32e4"
+      "evidence_sha256": "692af4c83ed3e71d83b1de617612bb2238a19490ace8b2ee4bf4ad9dc7947f0b"
     },
     {
       "frontier_id": "recursive-agents",
@@ -321,7 +321,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 590,
+      "duration_ms": 339,
       "results": [
         {
           "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
@@ -344,6 +344,16 @@
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         },
         {
+          "title": "Workplace Learning in Context",
+          "url": "https://doi.org/10.13023/etd.2026.513",
+          "doi": "https://doi.org/10.13023/etd.2026.513",
+          "publication_date": "2026-12-15",
+          "type": "dissertation",
+          "cited_by_count": 0,
+          "source_name": "UKnowledge (University of Kentucky)",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
           "title": "AI Does Not Work Until It Is Made to Work: A Sociomaterial Process Model of Generative AI Value Emergence (GAIVE)",
           "url": "https://openalex.org/W7222991181",
           "doi": null,
@@ -354,27 +364,17 @@
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         },
         {
-          "title": "Perception, Decision-Making and Safe Human Interaction in Intelligent Machines",
-          "url": "https://doi.org/10.21275/sr261031214523",
-          "doi": "https://doi.org/10.21275/sr261031214523",
-          "publication_date": "2026-12-13",
-          "type": "article",
+          "title": "How Do TechCores Generate Institutions, and How Do Institutions in Turn Shape TechCore Evolution? Institutional TechCores, Public Authorization, and Responsibility for Action",
+          "url": "https://doi.org/10.5281/zenodo.25161139",
+          "doi": "https://doi.org/10.5281/zenodo.25161139",
+          "publication_date": "2026-12-14",
+          "type": "preprint",
           "cited_by_count": 0,
-          "source_name": "International Journal of Science and Research (IJSR)",
-          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "ASTER - Agentic Science Toolkit for Exoplanet Research",
-          "url": "https://doi.org/10.1093/rasti/rzag106",
-          "doi": "https://doi.org/10.1093/rasti/rzag106",
-          "publication_date": "2026-12-12",
-          "type": "article",
-          "cited_by_count": 3,
-          "source_name": "RAS Techniques and Instruments",
+          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "cd97a9229f0408da98b6d537769d020559b3c1550851b501b12f779ba4c3768e"
+      "evidence_sha256": "9ab402a5c5aa5487991c953b18f8c5faac93bd4ae2d1d6a3e5743e95df606a21"
     },
     {
       "frontier_id": "recursive-agents",
@@ -382,7 +382,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 1430,
+      "duration_ms": 2407,
       "results": [
         {
           "title": "Recursive Self Improvement for Embodied Agents—A Survey of Mechanisms Evaluation and Open Challenges",
@@ -454,7 +454,7 @@
           "source": "https://api.crossref.org/works?query=autonomous+agents+recursive+software+engineering+self+improvement&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "e4fc5996b962698ebfcffa76c8f675125d729ee8e2af5e11e9786aeb1c87ea46"
+      "evidence_sha256": "79f7867ab6386d70294e34a97fcbcddf22c6cd578ac7c0437a178dff45da2b61"
     },
     {
       "frontier_id": "dtn",
@@ -462,9 +462,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 288,
+      "duration_ms": 218,
       "results": [],
-      "evidence_sha256": "7ac17a840ba401440e75ab1557c8582b03577baa68bfcb6c0585ffca50b36d5a"
+      "evidence_sha256": "b632f6828cad9b128c37ef892437dc40089cda58707b513975570f96bfdb3d8e"
     },
     {
       "frontier_id": "dtn",
@@ -472,8 +472,28 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 831,
+      "duration_ms": 318,
       "results": [
+        {
+          "title": "The Craft of Reliable Software: Integrity, Isolation and Diagnosis in Systems That Must Keep Working",
+          "url": "https://doi.org/10.67291/lzql4307",
+          "doi": "https://doi.org/10.67291/lzql4307",
+          "publication_date": "2026-12-13",
+          "type": "book",
+          "cited_by_count": 0,
+          "source_name": null,
+          "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "Share the Indicators, Not the Victim: Revocably Anonymous CTI Sharing with DACTIE",
+          "url": "https://openalex.org/W7252307263",
+          "doi": null,
+          "publication_date": "2026-12-12",
+          "type": "preprint",
+          "cited_by_count": 0,
+          "source_name": "arXiv",
+          "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
+        },
         {
           "title": "PV-PP Mathematics Guide - V2.3 Productive Value Productive Power (PV-PP) Framework",
           "url": "https://doi.org/10.5281/zenodo.25092754",
@@ -485,47 +505,27 @@
           "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
         },
         {
-          "title": "Dynamic Operational Equilibrium II: The Discovery of Operational Equilibrium and the Dynamic Management of Relational Spillover",
-          "url": "https://doi.org/10.5281/zenodo.25064651",
-          "doi": "https://doi.org/10.5281/zenodo.25064651",
-          "publication_date": "2026-12-10",
+          "title": "A Modular Framework for Disruption-Aware Infrastructure Maintenance Planning: Endogenous Project Formation, Counterfactual Service Loss, and Evidence from Copenhagen",
+          "url": "https://doi.org/10.48550/arxiv.2612.18619",
+          "doi": "https://doi.org/10.48550/arxiv.2612.18619",
+          "publication_date": "2026-12-11",
           "type": "preprint",
           "cited_by_count": 0,
-          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "source_name": "arXiv",
           "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
         },
         {
-          "title": "World-Computer-Based Virtual Cyber Security Operations Centers: An Evidence-Governed Architecture for Sovereign and Resilient Cyber-Physical Security",
-          "url": "https://doi.org/10.5281/zenodo.24741742",
-          "doi": "https://doi.org/10.5281/zenodo.24741742",
-          "publication_date": "2026-12-09",
-          "type": "preprint",
-          "cited_by_count": 0,
-          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
-          "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "The Topology of Emergent Cybersecurity Domains: Definitional Paradigms, Spacetime Mathematical Foundations, and Geo-Temporal Security Architectures",
-          "url": "https://doi.org/10.5281/zenodo.25016898",
-          "doi": "https://doi.org/10.5281/zenodo.25016898",
-          "publication_date": "2026-12-09",
-          "type": "article",
-          "cited_by_count": 0,
-          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
-          "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "Keep, Transform or Cut Off: Storage as a Network Resource in Satellite Systems",
-          "url": "https://doi.org/10.48550/arxiv.2612.14772",
-          "doi": "https://doi.org/10.48550/arxiv.2612.14772",
-          "publication_date": "2026-12-09",
+          "title": "Primitive Quantum Gates for Lattice Gauge Theories with Fermions",
+          "url": "https://openalex.org/W7252307013",
+          "doi": null,
+          "publication_date": "2026-12-11",
           "type": "preprint",
           "cited_by_count": 0,
           "source_name": "arXiv",
           "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "8c003e817cc4763b82d53b6379a7aff1c5371063fa0c934f5b16f6d75ced31d6"
+      "evidence_sha256": "9ae7ac9bc06ff15ba0ffcc92fe1f74b3b2bdcac4a5953d7545f8067e50f2538e"
     },
     {
       "frontier_id": "dtn",
@@ -533,7 +533,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 1764,
+      "duration_ms": 3089,
       "results": [
         {
           "title": "Delay-Tolerant Networking Bundle Protocol IANA Registries",
@@ -611,7 +611,7 @@
           "source": "https://api.crossref.org/works?query=delay+tolerant+networking+bundle+protocol+store+carry+forward&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "7159b261a8004440fdf47f793d7b873ae53252651c631df823dbc1c5f211882e"
+      "evidence_sha256": "ce3ccb9422750622a6e0c53c86f8701e10727385151b7fff8aec97966def60f7"
     },
     {
       "frontier_id": "p2p-browser",
@@ -619,9 +619,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 285,
+      "duration_ms": 254,
       "results": [],
-      "evidence_sha256": "73c5266e7f3ca5d2de6df222abc1f5ef70a845006aa97d233600509dae71faf5"
+      "evidence_sha256": "827028e187df7ca983609a245d06ba0ebdad04e4aec6a71eb8d7ab788b2775b6"
     },
     {
       "frontier_id": "p2p-browser",
@@ -629,7 +629,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 567,
+      "duration_ms": 630,
       "results": [
         {
           "title": "@libp2p/webrtc",
@@ -672,7 +672,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=libp2p+webtransport+webrtc+browser+peer+to+peer&size=5"
         }
       ],
-      "evidence_sha256": "36df54744a889b8f31850a60a475f6cff1cec5f828771de8657ad49e64717d61"
+      "evidence_sha256": "e0bcd6baeddaaee46ca2f28e15ad20f6776086f735fe6890f056c124652ce3eb"
     },
     {
       "frontier_id": "p2p-browser",
@@ -680,7 +680,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 286,
+      "duration_ms": 262,
       "results": [
         {
           "title": "Analisis Pemanfaatan Teknologi Blockchain dan Interplanetary File System (IPFS) untuk Mengatasi Single Point of Failure pada Hadoop = Analysis of Blockchain and Interplanetary File System (IPFS) Utilization for Overcome Single Point of Failure in Hadoop",
@@ -693,7 +693,7 @@
           "source": "https://api.openalex.org/works?search=libp2p+webtransport+webrtc+browser+peer+to+peer&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "e0edf8028875b63274e1da5bf8c5c3217df52524f6d3f70b3f4e33867bae7ce5"
+      "evidence_sha256": "c7cfbe1c63c646c910c87f3471dba82e008e2ed376a0195d8258ce24bf9efb1d"
     },
     {
       "frontier_id": "cognition-research",
@@ -701,8 +701,28 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 425,
+      "duration_ms": 186,
       "results": [
+        {
+          "title": "Workplace Learning in Context",
+          "url": "https://doi.org/10.13023/etd.2026.513",
+          "doi": "https://doi.org/10.13023/etd.2026.513",
+          "publication_date": "2026-12-15",
+          "type": "dissertation",
+          "cited_by_count": 0,
+          "source_name": "UKnowledge (University of Kentucky)",
+          "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
+          "title": "Jagged Access in Language Models: Theory, Study Design and Phenomenal Grounding",
+          "url": "https://doi.org/10.5281/zenodo.25161836",
+          "doi": "https://doi.org/10.5281/zenodo.25161836",
+          "publication_date": "2026-12-13",
+          "type": "article",
+          "cited_by_count": 0,
+          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
+        },
         {
           "title": "Foundations of the Integrative Science of Conscious Existence: A Mathematical Framework for Individuality, Interdependence and Adaptive Integration",
           "url": "https://doi.org/10.5281/zenodo.25133784",
@@ -732,29 +752,9 @@
           "cited_by_count": 0,
           "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
           "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "Is Anyone Home? Human consciousness, quantum minds, and an AI's attempt to think about its own",
-          "url": "https://doi.org/10.5281/zenodo.24910756",
-          "doi": "https://doi.org/10.5281/zenodo.24910756",
-          "publication_date": "2026-12-07",
-          "type": "book",
-          "cited_by_count": 0,
-          "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
-          "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "THE ARCHITECTURE OF MIND",
-          "url": "https://doi.org/10.5281/zenodo.24936547",
-          "doi": "https://doi.org/10.5281/zenodo.24936547",
-          "publication_date": "2026-12-07",
-          "type": "book",
-          "cited_by_count": 0,
-          "source_name": "PhilPapers (PhilPapers Foundation)",
-          "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "4732990c8dd8f6f66fb38abf95f9798d33e709f7b2bc997751d841d53498c40a"
+      "evidence_sha256": "017ace614bf05ba54af49d6800bcd810bbc187990c7233924f7312389302031f"
     },
     {
       "frontier_id": "cognition-research",
@@ -762,7 +762,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 2506,
+      "duration_ms": 5391,
       "results": [
         {
           "title": "Reflective AI Consciousness: A Model for Self-Questioning Through a Dedicated Workspace",
@@ -841,7 +841,7 @@
           "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "48a933be937fcab1d2e5b4df691ad5602c3e8b3628b44b48d39a880643127cd2"
+      "evidence_sha256": "6b4e5e1e96761300dda647fdd1ac47718a8aed07ac19890ad6c71c05cd906bbb"
     }
   ],
   "stats": {
@@ -850,5 +850,5 @@
     "successful": 17,
     "failed": 0
   },
-  "root_sha256": "f0c7b820adaa94338e0a3adc68b8920beb7b9e0f498c90ad10c94502632b629f"
+  "root_sha256": "f660efaa49835dddbdfa78bce3acd8d27f5406f92e56f2a03d892212cff63937"
 }
