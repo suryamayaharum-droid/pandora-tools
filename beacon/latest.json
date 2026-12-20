@@ -1,6 +1,6 @@
 {
   "schema": "meaw.public-wake-beacon/v1",
-  "generated_at": "2026-12-20T12:16:23.956322+00:00",
+  "generated_at": "2026-12-20T17:22:33.151878+00:00",
   "mode": "public-readonly-research",
   "authority": "evidence-only; never policy or private-memory authority",
   "frontier_sha256": "07138c43d59ca272403cd83d12594dc40ce7d068eced3b1a2612f8c4da0ca896",
@@ -11,7 +11,7 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 504,
+      "duration_ms": 397,
       "results": [
         {
           "title": "KarpelesLab/oxinfer",
@@ -59,7 +59,7 @@
           "source": "https://api.github.com/search/repositories?q=browser+wasm+webgpu+local+llm+inference&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "36cb6998f096297292cacf4a0711a817d7cc34e88a793fe5be1e51482b02ea4f"
+      "evidence_sha256": "0cf57e2c6a5ae5c306164ac1b4d72f138d821d922a3434630998a07185ec684b"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -67,7 +67,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 386,
+      "duration_ms": 228,
       "results": [
         {
           "title": "@mlc-ai/web-llm",
@@ -110,7 +110,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=browser+wasm+webgpu+local+llm+inference&size=5"
         }
       ],
-      "evidence_sha256": "6e407c3aeb4e12a3725cc2fff2dfcd713497e8b2f8c214d623a9d1d81e031d8d"
+      "evidence_sha256": "731609841ad291a78370265c8cf7e2ce1df8127eee58ff359f0ea6aa3a1e7e80"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -118,7 +118,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 585,
+      "duration_ms": 656,
       "results": [
         {
           "title": "WaterSoftHack cybertraining: reproducible data science, machine learning, and cloud and edge computing training for collaborative water science research",
@@ -171,7 +171,7 @@
           "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "09760f84c47a307955486f9ee6c756a58db51123debae4ec95721fb4d02189d1"
+      "evidence_sha256": "138bd386068a4266d185745824b16a552524de0d2c20226781a635dc66d470c2"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -179,7 +179,7 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 349,
+      "duration_ms": 286,
       "results": [
         {
           "title": "local-first-web/state",
@@ -191,7 +191,7 @@
           "source": "https://api.github.com/search/repositories?q=CRDT+local+first+automerge+synchronization&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "ebc00a1e9221db0b1f6984712afc44aa33c0b340169f4b3b8c7e763600c950c0"
+      "evidence_sha256": "d0bf58f76b5a8e5e6ba150559d86e62fc6c6b98a94a0d56e63b71b936b9d0ad0"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -199,7 +199,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 359,
+      "duration_ms": 208,
       "results": [
         {
           "title": "yjs",
@@ -242,7 +242,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=CRDT+local+first+automerge+synchronization&size=5"
         }
       ],
-      "evidence_sha256": "102257463e7d45cf717979f5ed759a6960ad7990e3b8eb79b1fd6d97b7aa2f21"
+      "evidence_sha256": "928f35282cd390fc2823c46a92505b88457ae09c64f3cf2fcb5d179d0125e961"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -250,7 +250,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 299,
+      "duration_ms": 368,
       "results": [
         {
           "title": "Schema-Aware CRDT Synchronization for Offline-First Agricultural Marketplaces",
@@ -303,7 +303,7 @@
           "source": "https://api.openalex.org/works?search=CRDT+local+first+automerge+synchronization&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "7c76b218dff97932f3e3e086191ce9e01701848cfe5c32b44517161e5e13a0f6"
+      "evidence_sha256": "d98fffd466c43dc71f08fcd01c2d41e81c8fd49b8403f009f5d41129b5dc0cd9"
     },
     {
       "frontier_id": "recursive-agents",
@@ -311,9 +311,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 293,
+      "duration_ms": 213,
       "results": [],
-      "evidence_sha256": "9edcb736665e6102e58169ce8bd7368c17f23f3fef3582c62e21f69388d49f1a"
+      "evidence_sha256": "71d9fa0b9019818f471ac9e8bd6a3e875219f42d6bfd2819716f26327eb80c1b"
     },
     {
       "frontier_id": "recursive-agents",
@@ -321,7 +321,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 388,
+      "duration_ms": 493,
       "results": [
         {
           "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
@@ -374,7 +374,7 @@
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "d28b6dbecad548fe4d561efe830d86fe3d2d3964c3d34603c1bd8574d0191821"
+      "evidence_sha256": "5f099b5cd77676396809c83a1f6bb87cff083d5b01774724242f54f6c86b290b"
     },
     {
       "frontier_id": "recursive-agents",
@@ -382,7 +382,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 1852,
+      "duration_ms": 664,
       "results": [
         {
           "title": "Recursive Self Improvement for Embodied Agents—A Survey of Mechanisms Evaluation and Open Challenges",
@@ -454,7 +454,7 @@
           "source": "https://api.crossref.org/works?query=autonomous+agents+recursive+software+engineering+self+improvement&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "5bb5b7069c59c775a4ff4f26d1e6fe1aad7c11fa5d8bf1ca5fb953f09e185ea2"
+      "evidence_sha256": "2e9182ad11d18cb02c154d6ea2287a7114c9eb7a36b56b2f2cdab456e1089ba5"
     },
     {
       "frontier_id": "dtn",
@@ -462,9 +462,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 293,
+      "duration_ms": 211,
       "results": [],
-      "evidence_sha256": "b242c396017829117d1ceb0d36487f82e1a8bfaf57c87eefc48efa5f3f452720"
+      "evidence_sha256": "c3973d67a0155a0495c8c5f88d7ca01d2bbd9a864d2e630718b18cbf45543fc9"
     },
     {
       "frontier_id": "dtn",
@@ -472,7 +472,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 358,
+      "duration_ms": 533,
       "results": [
         {
           "title": "Infrastructure-Free Person-to-Person Messaging Through Opportunistic Device Contacts: Protocol Design and Simulation",
@@ -525,7 +525,7 @@
           "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "e9893d49d8aeef43d0598fb459764b43a4bb15c20e1e9ffc03e6d295550a8cdf"
+      "evidence_sha256": "db4460d28a1b9445bee25160a80f63133df473bdb552cf884644a4059724c35e"
     },
     {
       "frontier_id": "dtn",
@@ -533,7 +533,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 2800,
+      "duration_ms": 987,
       "results": [
         {
           "title": "Delay-Tolerant Networking Bundle Protocol IANA Registries",
@@ -611,7 +611,7 @@
           "source": "https://api.crossref.org/works?query=delay+tolerant+networking+bundle+protocol+store+carry+forward&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "211c9201ae96793365a536957d591d290a0e85134a749b3d53ab68f4f4d5edc9"
+      "evidence_sha256": "72d0afb749eec168f8c39628625419690f4d4f0c91a1d3f86b492404361cfd8e"
     },
     {
       "frontier_id": "p2p-browser",
@@ -619,9 +619,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 331,
+      "duration_ms": 202,
       "results": [],
-      "evidence_sha256": "b3bac68542cacd3fa33a4fa3768dc53dd2cd31a87f6af0a8eb83135811b019a0"
+      "evidence_sha256": "40a6e3cad970893e6b5d653906e99a8eb8b2575ca32f7683632b9687c49bcaf0"
     },
     {
       "frontier_id": "p2p-browser",
@@ -629,7 +629,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 443,
+      "duration_ms": 326,
       "results": [
         {
           "title": "@libp2p/webrtc",
@@ -664,15 +664,15 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=libp2p+webtransport+webrtc+browser+peer+to+peer&size=5"
         },
         {
-          "title": "@libp2p/peer-record",
-          "url": "https://www.npmjs.com/package/@libp2p/peer-record",
-          "summary": "Used to transfer signed peer data across the network",
-          "version": "9.0.21",
-          "date": "2026-12-19T22:56:38.282Z",
+          "title": "@libp2p/peer-collections",
+          "url": "https://www.npmjs.com/package/@libp2p/peer-collections",
+          "summary": "Stores values against a peer id",
+          "version": "7.0.36",
+          "date": "2026-12-19T22:57:44.481Z",
           "source": "https://registry.npmjs.org/-/v1/search?text=libp2p+webtransport+webrtc+browser+peer+to+peer&size=5"
         }
       ],
-      "evidence_sha256": "278628220687e2bd05aa5cc872aab564b68a029b6a5fc5a14639ce54e9093006"
+      "evidence_sha256": "6e9981afcdccbec0f0b2f09f3022e5f75a373c0ff45b553d957446f68c3df306"
     },
     {
       "frontier_id": "p2p-browser",
@@ -680,7 +680,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 412,
+      "duration_ms": 313,
       "results": [
         {
           "title": "Analisis Pemanfaatan Teknologi Blockchain dan Interplanetary File System (IPFS) untuk Mengatasi Single Point of Failure pada Hadoop = Analysis of Blockchain and Interplanetary File System (IPFS) Utilization for Overcome Single Point of Failure in Hadoop",
@@ -693,7 +693,7 @@
           "source": "https://api.openalex.org/works?search=libp2p+webtransport+webrtc+browser+peer+to+peer&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "9595adecc3ba1d5135ca599519a4ba70c1a0363b7c5b3b4ec25beb36c9b02fbe"
+      "evidence_sha256": "60441efa74c7add2ff4309cd0413c30ad61ea7053b1b8bf30364776555d0b071"
     },
     {
       "frontier_id": "cognition-research",
@@ -701,7 +701,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 354,
+      "duration_ms": 465,
       "results": [
         {
           "title": "Liberation mathematics II: the relativity operator, a formal heuristic for stance and receptivity in unequal learning encounters",
@@ -754,7 +754,7 @@
           "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "cfa230533c8ded5d7a4a96a46e7ba344894c984d3cec3a5bebfdc88883510ad2"
+      "evidence_sha256": "84b5912f780f5dcccc87f2ae7f5fc9e373addf6065be2d8bc42cae174c3879b8"
     },
     {
       "frontier_id": "cognition-research",
@@ -762,7 +762,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 4618,
+      "duration_ms": 467,
       "results": [
         {
           "title": "Reflective AI Consciousness: A Model for Self-Questioning Through a Dedicated Workspace",
@@ -781,20 +781,6 @@
           "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         },
         {
-          "title": "Consciousness",
-          "url": "https://doi.org/10.1007/b106970",
-          "doi": "10.1007/b106970",
-          "publisher": "Springer US",
-          "published": {
-            "date-parts": [
-              [
-                2005
-              ]
-            ]
-          },
-          "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
-        },
-        {
           "title": "A Global Workspace Model Implementation and its Relations with Philosophy of Mind",
           "url": "https://doi.org/10.1142/s270507852150020x",
           "doi": "10.1142/s270507852150020x",
@@ -805,6 +791,20 @@
                 2021,
                 10,
                 25
+              ]
+            ]
+          },
+          "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
+        },
+        {
+          "title": "Consciousness",
+          "url": "https://doi.org/10.1007/b106970",
+          "doi": "10.1007/b106970",
+          "publisher": "Springer US",
+          "published": {
+            "date-parts": [
+              [
+                2005
               ]
             ]
           },
@@ -841,7 +841,7 @@
           "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "3d4b971a4997678ddda0118746c2f767e0947596b1cb1d8ef9a88203a8aa6864"
+      "evidence_sha256": "5b5a83cfaac3200060e4836be204efe901ee956bdd6b9d4e2c01f3195bb92eb1"
     }
   ],
   "stats": {
@@ -850,5 +850,5 @@
     "successful": 17,
     "failed": 0
   },
-  "root_sha256": "1b7445d5870eebdacc209a0eaff95fc5f064185b4af0a40366c21a9fed5a637d"
+  "root_sha256": "e39d6c519d1f4181377569eaf23f771f83b07f11329c7c87c916c7e8539915ed"
 }
