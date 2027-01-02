@@ -1,6 +1,6 @@
 {
   "schema": "meaw.public-wake-beacon/v1",
-  "generated_at": "2027-01-02T06:15:12.415882+00:00",
+  "generated_at": "2027-01-02T13:50:43.771259+00:00",
   "mode": "public-readonly-research",
   "authority": "evidence-only; never policy or private-memory authority",
   "frontier_sha256": "07138c43d59ca272403cd83d12594dc40ce7d068eced3b1a2612f8c4da0ca896",
@@ -11,17 +11,8 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 441,
+      "duration_ms": 499,
       "results": [
-        {
-          "title": "KarpelesLab/oxinfer",
-          "url": "https://github.com/KarpelesLab/oxinfer",
-          "summary": "Pure-Rust local inference for language, vision, image, speech and embedding models from Hugging Face (safetensors, GGUF, MLX). SIMD CPU kernels everywhere, Metal, CUDA and Vulkan GPUs, a WebAssembly + WebGPU browser build, and an OpenAI-compatible server.",
-          "stars": 24,
-          "language": "Rust",
-          "updated_at": "2027-01-02T04:44:25Z",
-          "source": "https://api.github.com/search/repositories?q=browser+wasm+webgpu+local+llm+inference&sort=updated&order=desc&per_page=5"
-        },
         {
           "title": "AIKitLLC/alien-candle-demo",
           "url": "https://github.com/AIKitLLC/alien-candle-demo",
@@ -29,6 +20,15 @@
           "stars": 0,
           "language": "JavaScript",
           "updated_at": "2026-12-28T03:11:39Z",
+          "source": "https://api.github.com/search/repositories?q=browser+wasm+webgpu+local+llm+inference&sort=updated&order=desc&per_page=5"
+        },
+        {
+          "title": "KarpelesLab/oxinfer",
+          "url": "https://github.com/KarpelesLab/oxinfer",
+          "summary": "Pure-Rust local inference for language, vision, image, speech and embedding models from Hugging Face (safetensors, GGUF, MLX). SIMD CPU kernels everywhere, Metal, CUDA and Vulkan GPUs, a WebAssembly + WebGPU browser build, and an OpenAI-compatible server.",
+          "stars": 24,
+          "language": "Rust",
+          "updated_at": "2027-01-02T04:44:25Z",
           "source": "https://api.github.com/search/repositories?q=browser+wasm+webgpu+local+llm+inference&sort=updated&order=desc&per_page=5"
         },
         {
@@ -59,7 +59,7 @@
           "source": "https://api.github.com/search/repositories?q=browser+wasm+webgpu+local+llm+inference&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "7d05b6321075c3e3a27ed06b2520e69ba5fbf199598169d34ad035d8baf57ba9"
+      "evidence_sha256": "bb330c507ec2829c0a7c895254dd65ccd89756a281216d0121a5e5da82c3a2f4"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -67,7 +67,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 190,
+      "duration_ms": 163,
       "results": [
         {
           "title": "@mlc-ai/web-llm",
@@ -110,7 +110,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=browser+wasm+webgpu+local+llm+inference&size=5"
         }
       ],
-      "evidence_sha256": "a0475f418e9c6fb19e6011765d8afb04e5ee51781a2f491ffc606a1220d10fa8"
+      "evidence_sha256": "ad35208371aff1835466473b42408f878e2efd911b95eac6e3b6d09d902a5e59"
     },
     {
       "frontier_id": "browser-local-ai",
@@ -118,7 +118,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 351,
+      "duration_ms": 642,
       "results": [
         {
           "title": "Scaling interactive genome visualization in JBrowse 2",
@@ -171,7 +171,7 @@
           "source": "https://api.openalex.org/works?search=browser+wasm+webgpu+local+llm+inference&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "30ee009fee6e1ed28f8e729505584441acb5502c8fac28044b23dc864795218f"
+      "evidence_sha256": "1b7c80dcf46403f2265162ff0f59b6c808d78431e17a9d189975abdc378690e9"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -179,7 +179,7 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 264,
+      "duration_ms": 283,
       "results": [
         {
           "title": "local-first-web/state",
@@ -191,7 +191,7 @@
           "source": "https://api.github.com/search/repositories?q=CRDT+local+first+automerge+synchronization&sort=updated&order=desc&per_page=5"
         }
       ],
-      "evidence_sha256": "319bbf28d5efda41b88e3222153353b1245c3ea10210e8a1fa24e56cafb386da"
+      "evidence_sha256": "979c08b64f258b6114830881b2c1c27e67a52a3fcb8455d6f4ecaa0888399154"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -199,7 +199,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 197,
+      "duration_ms": 152,
       "results": [
         {
           "title": "yjs",
@@ -242,7 +242,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=CRDT+local+first+automerge+synchronization&size=5"
         }
       ],
-      "evidence_sha256": "74a97f76417b3ce5ced302b265e205f593a7f93b94a7912935bcc014ae8cbc2c"
+      "evidence_sha256": "0f22473b9c22640069552be7308a58fec2b8d1c1c39417dac30972728045ae3b"
     },
     {
       "frontier_id": "local-first-crdt",
@@ -250,7 +250,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 272,
+      "duration_ms": 371,
       "results": [
         {
           "title": "MeshSync (OADS-019): A Zero-Knowledge, Branch-Aware CRDT and Product-Quantized Vector Delta-Sync Protocol for Local-First and Edge AI",
@@ -268,7 +268,7 @@
           "doi": "https://doi.org/10.1016/j.future.2026.108987",
           "publication_date": "2026-12-24",
           "type": "article",
-          "cited_by_count": 1,
+          "cited_by_count": 2,
           "source_name": "Future Generation Computer Systems",
           "source": "https://api.openalex.org/works?search=CRDT+local+first+automerge+synchronization&per-page=5&sort=publication_date%3Adesc"
         },
@@ -303,7 +303,7 @@
           "source": "https://api.openalex.org/works?search=CRDT+local+first+automerge+synchronization&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "7fdea7bed50385113cf5740e1a6580ea62c9d1afad5099e4ce6148d93ab21b27"
+      "evidence_sha256": "d66bda936c8e1478dcd888982625da9dc812c7c67dcd1b6f909884001d569079"
     },
     {
       "frontier_id": "recursive-agents",
@@ -311,9 +311,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 231,
+      "duration_ms": 238,
       "results": [],
-      "evidence_sha256": "a18e9cc14feed0c43104bc1ace819e535649391b733014af63a435f8f0e2711e"
+      "evidence_sha256": "e32b4eb2f78a5a8b873f0d17d2fc66df157f0de8e825d2972ec82bc7b5db0392"
     },
     {
       "frontier_id": "recursive-agents",
@@ -321,7 +321,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 225,
+      "duration_ms": 435,
       "results": [
         {
           "title": "Toward a generative architecture for human–AI collaboration: A systematic review-based microfoundational framework for value creation",
@@ -344,6 +344,16 @@
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         },
         {
+          "title": "Artificial Intelligence in Research and Development: A Systematic Review of Automation, Augmentation, and Intelligent Decision-Making",
+          "url": "https://doi.org/10.66972/iscis202740",
+          "doi": "https://doi.org/10.66972/iscis202740",
+          "publication_date": "2027-01-01",
+          "type": "review",
+          "cited_by_count": 0,
+          "source_name": "International Scientific Spectrum",
+          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
+        },
+        {
           "title": "International Journal on Cybernetics & Informatics",
           "url": "https://doi.org/10.5121/ijci",
           "doi": "https://doi.org/10.5121/ijci",
@@ -362,19 +372,9 @@
           "cited_by_count": 2,
           "source_name": "Communications in Transportation Research",
           "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
-        },
-        {
-          "title": "Recent advances in reinforcement learning algorithms for autonomous driving systems",
-          "url": "https://doi.org/10.26599/commtr.2026.9640053",
-          "doi": "https://doi.org/10.26599/commtr.2026.9640053",
-          "publication_date": "2026-12-31",
-          "type": "article",
-          "cited_by_count": 1,
-          "source_name": "Communications in Transportation Research",
-          "source": "https://api.openalex.org/works?search=autonomous+agents+recursive+software+engineering+self+improvement&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "87986b6bd8458de0a84159316ee9db472e7764d6972cb0f89ce78b5c8efba680"
+      "evidence_sha256": "deb001322927b13c3493a7f1065e05a0f6dfe81cb7e873e8249bde2bc503c1ab"
     },
     {
       "frontier_id": "recursive-agents",
@@ -382,7 +382,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 1485,
+      "duration_ms": 2037,
       "results": [
         {
           "title": "Recursive Self Improvement for Embodied Agents—A Survey of Mechanisms Evaluation and Open Challenges",
@@ -456,7 +456,7 @@
           "source": "https://api.crossref.org/works?query=autonomous+agents+recursive+software+engineering+self+improvement&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "87947eba883ff23843b71994826edf738d7990525046f1181ab85fad93eb0874"
+      "evidence_sha256": "08027ee11b3a6d892af38f3ebba33f38f8e6dfb182ba8e964ce806ee1b83db95"
     },
     {
       "frontier_id": "dtn",
@@ -464,9 +464,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 265,
+      "duration_ms": 248,
       "results": [],
-      "evidence_sha256": "c7d623fdfffd1fd3cd6ce7e2933d8f7bb5b2a9a0c192236d76d055fce1f4e9ed"
+      "evidence_sha256": "fc4dc074646cad025b5ba36a0a889e30ea3b300509dda185dabb6780fed908e2"
     },
     {
       "frontier_id": "dtn",
@@ -474,12 +474,12 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 251,
+      "duration_ms": 424,
       "results": [
         {
           "title": "iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing",
-          "url": "https://openalex.org/W7255436299",
-          "doi": null,
+          "url": "https://doi.org/10.48550/arxiv.2612.49403",
+          "doi": "https://doi.org/10.48550/arxiv.2612.49403",
           "publication_date": "2026-12-30",
           "type": "preprint",
           "cited_by_count": 0,
@@ -527,7 +527,7 @@
           "source": "https://api.openalex.org/works?search=delay+tolerant+networking+bundle+protocol+store+carry+forward&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "445adaad77afdba4535b4256e3b22b9cc3d32fb23d1c77a6bd7f25d44f9a2b27"
+      "evidence_sha256": "b182d7c943f6e39bf73467bfdda31a30137efe30051416db47a9c901698e4a81"
     },
     {
       "frontier_id": "dtn",
@@ -535,7 +535,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 637,
+      "duration_ms": 3660,
       "results": [
         {
           "title": "Delay-Tolerant Networking Bundle Protocol IANA Registries",
@@ -613,7 +613,7 @@
           "source": "https://api.crossref.org/works?query=delay+tolerant+networking+bundle+protocol+store+carry+forward&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "3586903e3aaf29941483fd49d8ddc1fe72e63ad1842e5f4306c87751855cdd6d"
+      "evidence_sha256": "d99146e6d6c52ec58d8473a789a5606ebb84d1a73f52036877839904211403d7"
     },
     {
       "frontier_id": "p2p-browser",
@@ -621,9 +621,9 @@
       "adapter": "github",
       "status": "ok",
       "error": "",
-      "duration_ms": 422,
+      "duration_ms": 281,
       "results": [],
-      "evidence_sha256": "8335bae6712baf0d30776638ed4fd5003797b1de0d490650e74dc1776354823d"
+      "evidence_sha256": "49ef0987614eaaecb0712db1ae31523550e10c89c5e2cbea71582c86b97ea8fb"
     },
     {
       "frontier_id": "p2p-browser",
@@ -631,7 +631,7 @@
       "adapter": "npm",
       "status": "ok",
       "error": "",
-      "duration_ms": 258,
+      "duration_ms": 247,
       "results": [
         {
           "title": "@libp2p/webrtc",
@@ -674,7 +674,7 @@
           "source": "https://registry.npmjs.org/-/v1/search?text=libp2p+webtransport+webrtc+browser+peer+to+peer&size=5"
         }
       ],
-      "evidence_sha256": "0b4eb68959744f7c42a2c7f611d9590719615afb25a464c6bafa545440cefc1e"
+      "evidence_sha256": "647ec111d1936da490c71ef0c54850aa68ba2dc73a5bca73c47338d5d4b7e019"
     },
     {
       "frontier_id": "p2p-browser",
@@ -682,7 +682,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 168,
+      "duration_ms": 293,
       "results": [
         {
           "title": "Analisis Pemanfaatan Teknologi Blockchain dan Interplanetary File System (IPFS) untuk Mengatasi Single Point of Failure pada Hadoop = Analysis of Blockchain and Interplanetary File System (IPFS) Utilization for Overcome Single Point of Failure in Hadoop",
@@ -695,7 +695,7 @@
           "source": "https://api.openalex.org/works?search=libp2p+webtransport+webrtc+browser+peer+to+peer&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "4fc67781f4a19ac4315e4c281fd911901af126e3df61656ee97607625338e56f"
+      "evidence_sha256": "815c769a1f28dbef79082a0fbfc8af7625628ba9beecca3877dc17c198c7efcf"
     },
     {
       "frontier_id": "cognition-research",
@@ -703,7 +703,7 @@
       "adapter": "openalex",
       "status": "ok",
       "error": "",
-      "duration_ms": 178,
+      "duration_ms": 325,
       "results": [
         {
           "title": "Surplus Reality between Death and Creativity: An Eternalist Perspective",
@@ -756,7 +756,7 @@
           "source": "https://api.openalex.org/works?search=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&per-page=5&sort=publication_date%3Adesc"
         }
       ],
-      "evidence_sha256": "6f1d21af0f4a8d6af624ab56d71582ca83c7e0c3dc8a20fdc29ddd9f35a690c7"
+      "evidence_sha256": "8ea9af1d433fa53c9f36f39f3a16154312d5f1e9bbab206871ce2678eeb25f8e"
     },
     {
       "frontier_id": "cognition-research",
@@ -764,7 +764,7 @@
       "adapter": "crossref",
       "status": "ok",
       "error": "",
-      "duration_ms": 1739,
+      "duration_ms": 2174,
       "results": [
         {
           "title": "Reflective AI Consciousness: A Model for Self-Questioning Through a Dedicated Workspace",
@@ -843,7 +843,7 @@
           "source": "https://api.crossref.org/works?query=artificial+intelligence+metacognition+global+workspace+self+model+consciousness+indicators&rows=5&select=DOI%2Ctitle%2CURL%2Cpublisher%2Cpublished%2Ccreated"
         }
       ],
-      "evidence_sha256": "5153b58fa6d7e4f6f9a1c8c7163e0613c81c7ca00c93cf4a033105ae9cd3bfee"
+      "evidence_sha256": "3ed67ab3d0f7c5002f0359b17c3c7669c3f3fd84e4637b12bf3ec1664bbad5d0"
     }
   ],
   "stats": {
@@ -852,5 +852,5 @@
     "successful": 17,
     "failed": 0
   },
-  "root_sha256": "7b4a42ba5d2368287252036e9250a61aaa42aca6581bbc76a41369907d0df4a0"
+  "root_sha256": "b657f40c5749cd0ac631ac1fa309c68ff811be8575e4d671fcb2a91cafc96181"
 }
